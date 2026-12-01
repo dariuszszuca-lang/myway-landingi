@@ -1,7 +1,7 @@
-/* Okienko „Oferta listopadowa” (Fundacja MyWay). Pokazuje się przy każdym wejściu do 01.12.2026 23:00 (przedłużona 30.11), potem samo znika.
+/* Okienko „Oferta listopadowa” (Fundacja MyWay). Pokazuje się przy każdym wejściu do 06.12.2026 23:59 (przedłużona 30.11 i 01.12), potem samo znika.
    Teksty bez słów zakazanych w Google Ads. Usunięcie promocji: zdejmij <script src="/main/promo-listopad.js"> ze stron. */
 (function () {
-  var KONIEC = new Date('2026-12-01T23:00:00+01:00');
+  var KONIEC = new Date('2026-12-06T23:59:00+01:00');
   var SKORKA = (document.currentScript && document.currentScript.getAttribute('data-skorka')) || 'las';
   if (Date.now() >= KONIEC.getTime()) return;
 
@@ -69,7 +69,7 @@
       '<div class="mwp-tresc">' +
       '<h2 class="mwp-h">4-tygodniowy pobyt<br><em>teraz taniej</em></h2>' +
       '<p class="mwp-pod">Kameralny ośrodek w Kąpinie, w otoczeniu lasu. Zadzwoń, wszystko wyjaśnimy. Rozmowa jest bez zobowiązań.</p>' +
-      '<div class="mwp-zegar"></div><div class="mwp-do">Oferta przedłużona do 1 grudnia, godz. 23:00</div>' +
+      '<div class="mwp-zegar"></div><div class="mwp-do">Oferta przedłużona do 6 grudnia, godz. 23:59</div>' +
       '<div class="mwp-tt">Szczegóły pod telefonem</div>' +
       '<a class="mwp-tel mwp-t1" href="tel:+48731395295">' + tel + '731 395 295</a>' +
       '<a class="mwp-tel mwp-t2" href="tel:+48536598821">' + tel + '536 598 821</a>' +
